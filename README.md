@@ -9,10 +9,10 @@
 
   <h3>📜 Daily Wisdom</h3>
   <blockquote>
-    "To wake up every day with a whisper of a dream and then put pen to paper to make it a reality" <br>
-    &mdash; <i>Samuel Colbran</i>
+    "Read not only between the lines, but also what is not written." <br>
+    &mdash; <i>Vijay Kedia</i>
   </blockquote>
-  <p><sub><i>Generated on: 11/28/2026, 4:19:44 PM</i></sub></p>
+  <p><sub><i>Generated on: 11/29/2026, 4:16:26 PM</i></sub></p>
 
   <br />
   
