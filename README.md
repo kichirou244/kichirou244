@@ -9,10 +9,10 @@
 
   <h3>📜 Daily Wisdom</h3>
   <blockquote>
-    "Read not only between the lines, but also what is not written." <br>
+    "If the management has not performed well in their bad times in the past, chances are they will not perform well in their good times in the future too." <br>
     &mdash; <i>Vijay Kedia</i>
   </blockquote>
-  <p><sub><i>Generated on: 11/29/2026, 4:16:26 PM</i></sub></p>
+  <p><sub><i>Generated on: 11/30/2026, 5:27:42 PM</i></sub></p>
 
   <br />
   
