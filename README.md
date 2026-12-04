@@ -9,10 +9,10 @@
 
   <h3>📜 Daily Wisdom</h3>
   <blockquote>
-    "Laissez faire laissez passer." <br>
-    &mdash; <i>François Quesnay</i>
+    "Passion without purpose leads to frustration.Purpose without passion leads to procrastination.Passion with purpose leads to success." <br>
+    &mdash; <i>Valerie J. Lewis Coleman</i>
   </blockquote>
-  <p><sub><i>Generated on: 12/3/2026, 6:16:15 AM</i></sub></p>
+  <p><sub><i>Generated on: 12/4/2026, 9:27:50 AM</i></sub></p>
 
   <br />
   
