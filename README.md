@@ -9,10 +9,10 @@
 
   <h3>📜 Daily Wisdom</h3>
   <blockquote>
-    "In the middle of all the ordinary--something extraordinary shows up." <br>
-    &mdash; <i>KariAnne Wood</i>
+    "Soon, when all is well, you're going to look back on this period of your life and be so glad that you never gave up." <br>
+    &mdash; <i>Brittany Burgunder</i>
   </blockquote>
-  <p><sub><i>Generated on: 12/5/2026, 4:41:22 PM</i></sub></p>
+  <p><sub><i>Generated on: 12/6/2026, 4:22:19 PM</i></sub></p>
 
   <br />
   
