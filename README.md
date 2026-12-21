@@ -9,10 +9,10 @@
 
   <h3>📜 Daily Wisdom</h3>
   <blockquote>
-    "When you look at a rose try to focus on its beauty, not its thorns." <br>
-    &mdash; <i>Matshona Dhliwayo</i>
+    "If you wanna capture me,capture me wretched,that's the real me.My brokennessis my beauty.My smile isa brief facade." <br>
+    &mdash; <i>Apoorva Prajapati</i>
   </blockquote>
-  <p><sub><i>Generated on: 12/20/2026, 1:57:56 PM</i></sub></p>
+  <p><sub><i>Generated on: 12/21/2026, 2:45:37 PM</i></sub></p>
 
   <br />
   
