@@ -9,10 +9,10 @@
 
   <h3>📜 Daily Wisdom</h3>
   <blockquote>
-    "Frequently in life, you have to take irrelevant paths in order to reach the correct destination." <br>
-    &mdash; <i>Aditi Dufare</i>
+    "Too much time is wasted listening to the noise of the mind - and too little is spent living from the love and power of the heart." <br>
+    &mdash; <i>Rasheed Ogunlaru</i>
   </blockquote>
-  <p><sub><i>Generated on: 12/27/2026, 2:41:01 PM</i></sub></p>
+  <p><sub><i>Generated on: 12/28/2026, 3:43:47 PM</i></sub></p>
 
   <br />
   
