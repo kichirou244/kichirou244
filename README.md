@@ -9,10 +9,10 @@
 
   <h3>📜 Daily Wisdom</h3>
   <blockquote>
-    "Too much time is wasted listening to the noise of the mind - and too little is spent living from the love and power of the heart." <br>
-    &mdash; <i>Rasheed Ogunlaru</i>
+    "Wisdom is a great prophet, faith is a great warrior, knowledge is a great sage, and virtue is a great priest." <br>
+    &mdash; <i>Matshona Dhliwayo</i>
   </blockquote>
-  <p><sub><i>Generated on: 12/28/2026, 3:43:47 PM</i></sub></p>
+  <p><sub><i>Generated on: 12/29/2026, 3:45:42 PM</i></sub></p>
 
   <br />
   
